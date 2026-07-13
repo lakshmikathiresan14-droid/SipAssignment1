@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Travel Destination Card</title>
+
+    <style>
+        body{
+            font-family: Arial, sans-serif;
+            background: #f0f4f8;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        .card{
+            width: 320px;
+            background: white;
+            border-radius: 20px;
+            overflow: hidden;
+            padding: 15px;          /* Padding */
+            margin: 20px;           /* Margin */
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+            position: relative;
+            transition: 0.4s;
+        }
+
+        /* Using ::before */
+        .card::before{
+            content: "✈ Popular Destination";
+            display: block;
+            background: #4ad3e29f;
+            color: white;
+            text-align: center;
+            padding: 8px;
+            border-radius: 10px;
+            margin-bottom: 10px;
+        }
+
+        .card:hover{
+            transform: translateY(-10px);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+        }
+
+        img{
+            width: 100%;
+            height: 200px;
+            object-fit: contain;
+            border-radius: 15px;    /* Border Radius */
+        }
+
+        img:hover{
+            opacity: 0.9;
+        }
+
+        h2{
+            margin-top: 15px;
+            color: #333;
+        }
+
+        p{
+            color: #666;
+            line-height: 1.5;
+            margin-bottom: 20px;
+        }
+
+        button{
+            width: 100%;
+            padding: 12px;
+            border: none;
+            border-radius: 10px;
+            background: #4a90e2;
+            color: white;
+            font-size: 16px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        button:hover{
+            background: #ff6b6b;
+            transform: scale(1.05);
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="card">
+
+        <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb" alt="Switzerland" width="500">
+        
+
+        <h2>SWITZERLAND </h2>
+
+        <p>
+            Explore the breathtaking country of Switzerland, renowned for its majestic Alps,
+    crystal-clear lakes, charming villages, world-famous chocolates, scenic train journeys,
+    and picturesque landscapes.
+        </p>
+
+        <button>Visit Now</button>
+
+    </div>
+
+</body>
+</html>
